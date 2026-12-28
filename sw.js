@@ -1,7 +1,7 @@
 // ブンドリオン オフライン対応
 // ネットにつながるときは新しい版を取りにいき、つながらないときは保存した版で起動する
 const PREFIX = 'bundorion-';
-const CACHE = PREFIX + '1.0.0';
+const CACHE = PREFIX + '1.4.1';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
